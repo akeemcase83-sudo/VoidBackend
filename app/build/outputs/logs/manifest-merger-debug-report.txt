@@ -1,0 +1,868 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:2:1-34:12
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:2:1-34:12
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:2:1-34:12
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:2:1-34:12
+MERGED from [com.google.android.gms:play-services-ads:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/57b9986437ce778bf434b369a09610e9/transformed/play-services-ads-25.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:17:1-116:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/77151e8c28c3910bc4881efe02f6f83e/transformed/play-services-appset-16.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5bd13d6292a64142f2bac115c6e5f03d/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.android.ump:user-messaging-platform:4.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/4334498968053fe595f7b13169321ec7/transformed/user-messaging-platform-4.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/5268d9a0c4be2a64cf4b31fd3d875c93/transformed/play-services-measurement-base-20.1.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c46b270b4311759e122d9139a095b4d9/transformed/fragment-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/115efb96f2948c6fa30de9b11c1f2f2d/transformed/foundation-layout/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/e4b295f16123f39219ba3bf24f3d515a/transformed/animation-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a9bd45d0fe102beb23a64abdfdefb691/transformed/ui-tooling-data/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/cddfabf76d8795f0c6e1770937ffe5d0/transformed/ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/c26a648b94f3cfbad25784751f4f1ffc/transformed/ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/39a62c835bb7b8d91710bf0f8642342c/transformed/material-ripple/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a8bd1a284f926371ef1d763beb1e5be8/transformed/ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/0947f9d09be56c6774abe8de83515e26/transformed/ui-graphics/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/2a019f383733515872af9ded23e610de/transformed/ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/3c3a639646bb518399b054447d8a80a9/transformed/ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/0cdadeeb518454bc4d2e4e238d34805f/transformed/material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a0b39b9a06c79d8671e4b1875429ab4d/transformed/foundation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7be4d8b8084e0f960d9c30dbab548fda/transformed/animation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/05f228cc01e80fc0e700a44762076e80/transformed/ui/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/094f7ebbae51146e1e39567cf7df73db/transformed/activity-ktx-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/676db7dc3b8c8f786a6be602931f6806/transformed/activity-1.11.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/60d074b92cb641847c1727550a7d82cd/transformed/activity-compose-1.11.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.browser:browser:1.8.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5a0e1cfa290427fe3558179ebba3ca87/transformed/browser-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.webkit:webkit:1.12.1] /Users/akeem/.gradle/caches/9.5.1/transforms/6fad1dbbab772a7f707c6193d6240e73/transformed/webkit-1.12.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/862ed6842ff77f321b16b5b21052711a/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.6.0] /Users/akeem/.gradle/caches/9.5.1/transforms/578421d59389d387a17b9f76acffdf41/transformed/transition-1.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/bf5e3bbdad1655c3f8240a1d7e356d51/transformed/window-core/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/1ec24a314b15d2dcb044d0ef59ae866f/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/0cd0475d021f98e7ac31a71db1216fb3/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/b505d9b19a727a2ebaf2d0010c8b29a7/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5c7883699d60705db34f5a1e39ef9041/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/b64552650a4b040e0f28eb9df6d37cc0/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/f1203e017f8f1099a6122bfd9b57e5f5/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/b3b867d7b7998abae3d9b2937f464429/transformed/ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/59b1fbe302b51dff187c0e56a87d6fd0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7246238c78326db043b1e53d37a1f4de/transformed/runtime-retain/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/f6d6987e090a6a29b9c0bc71a698e7f2/transformed/runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/ab7ceff13212f223f8e9e8b94e3a55f4/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/eb45fefede8d43c71b185108d7a24d8c/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/15411b8f52c6d7d23499a015d3ebcdb1/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/25328cf3098186f706280bfc7da93552/transformed/savedstate-ktx-1.3.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/34972445db540ad00404a3010c547436/transformed/savedstate-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/11c8883303eda6541ac0db5ceabd1856/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/6771003b1ec193b48f9f2661ff9b4ac9/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/49fc90797bcf531cf3d791901138af64/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/05de435bfffd8f37d080485b547eeac4/transformed/lifecycle-service-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/f2f42d4ee762c714c54c4368ce996aa4/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/c2c10a3ebc4a1aa2d8a364eb9c7ec8f5/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/df74e2849e4689eac0acedf24adc7cf8/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/a4ff4f32106dd92f42bbe7168c9c9e14/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/e382151d6de22fe92a0296d96b3b2950/transformed/runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/8ee965c06f12066f6f49c823aca175c4/transformed/runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/787b9ca17720d87ca93738f0f7ca891f/transformed/savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/955d555648a8b5a94d7ecdd6a31c05f3/transformed/core-ktx-1.17.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/21c74892718447d6a87b492ffe167d68/transformed/datastore-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/baa35b13a25c2fbf4560f20bdbafe4ed/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/akeem/.gradle/caches/9.5.1/transforms/fb9cd0a20ca8efc899528d1cdd517bd5/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7c7a0ad9c3b9eb5e31ecf8ff92c849e7/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/1aed30a5e18298c45854f73a85fd716d/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/f682bc9a3e4b93d7140e7e956acf59f9/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.sqlite:sqlite-framework:2.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/a77fd5a213c6020758c9b0a58de46c7c/transformed/sqlite-framework-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite:2.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d3fd86900f84904981ffbf9366a7528f/transformed/sqlite-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/822bc2bd15fb339acb5cb94d9e34323e/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c2d4cccaa7201f98245b2abbb65dd669/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/e6a436eda51aad971dcd3d12b3f59f83/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ec264954d5c650a18607794884683e3a/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:4:5-67
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:23:5-67
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:5:5-79
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:26:5-79
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:5:22-76
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:6:5-108
+	android:maxSdkVersion
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:6:79-105
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:6:22-78
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:7:22-76
+application
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:9:5-33:19
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:9:5-33:19
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:70:5-114:19
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:70:5-114:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/77151e8c28c3910bc4881efe02f6f83e/transformed/play-services-appset-16.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/77151e8c28c3910bc4881efe02f6f83e/transformed/play-services-appset-16.0.1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5bd13d6292a64142f2bac115c6e5f03d/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5bd13d6292a64142f2bac115c6e5f03d/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/5268d9a0c4be2a64cf4b31fd3d875c93/transformed/play-services-measurement-base-20.1.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/5268d9a0c4be2a64cf4b31fd3d875c93/transformed/play-services-measurement-base-20.1.2/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7c7a0ad9c3b9eb5e31ecf8ff92c849e7/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7c7a0ad9c3b9eb5e31ecf8ff92c849e7/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:24:5-29:19
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:24:5-29:19
+	android:extractNativeLibs
+		INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:15:9-35
+	android:label
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:13:9-41
+	android:roundIcon
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:14:9-54
+	android:icon
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:12:9-43
+	android:allowBackup
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:11:9-35
+	android:theme
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:16:9-42
+	android:usesCleartextTraffic
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:17:9-44
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:10:9-40
+meta-data#com.google.android.gms.ads.APPLICATION_ID
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:20:9-22:70
+	android:value
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:22:13-67
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:21:13-69
+activity#com.akeem.voidapp.MainActivity
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:24:9-32:20
+	android:screenOrientation
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:27:13-49
+	android:exported
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:26:13-36
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:25:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:28:13-31:29
+action#android.intent.action.MAIN
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:29:17-69
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:29:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:30:17-77
+	android:name
+		ADDED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml:30:27-74
+uses-sdk
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.gms:play-services-ads:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/57b9986437ce778bf434b369a09610e9/transformed/play-services-ads-25.0.0/AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/57b9986437ce778bf434b369a09610e9/transformed/play-services-ads-25.0.0/AndroidManifest.xml:21:5-23:52
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/fe9fd9b05415bc79ff7e5634e554bbfa/transformed/play-services-ads-identifier-18.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/77151e8c28c3910bc4881efe02f6f83e/transformed/play-services-appset-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-appset:16.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/77151e8c28c3910bc4881efe02f6f83e/transformed/play-services-appset-16.0.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5bd13d6292a64142f2bac115c6e5f03d/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5bd13d6292a64142f2bac115c6e5f03d/transformed/play-services-tasks-18.2.0/AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:4.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/4334498968053fe595f7b13169321ec7/transformed/user-messaging-platform-4.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.ump:user-messaging-platform:4.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/4334498968053fe595f7b13169321ec7/transformed/user-messaging-platform-4.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/5268d9a0c4be2a64cf4b31fd3d875c93/transformed/play-services-measurement-base-20.1.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/5268d9a0c4be2a64cf4b31fd3d875c93/transformed/play-services-measurement-base-20.1.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c46b270b4311759e122d9139a095b4d9/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c46b270b4311759e122d9139a095b4d9/transformed/fragment-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/115efb96f2948c6fa30de9b11c1f2f2d/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/115efb96f2948c6fa30de9b11c1f2f2d/transformed/foundation-layout/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/e4b295f16123f39219ba3bf24f3d515a/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/e4b295f16123f39219ba3bf24f3d515a/transformed/animation-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a9bd45d0fe102beb23a64abdfdefb691/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a9bd45d0fe102beb23a64abdfdefb691/transformed/ui-tooling-data/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/cddfabf76d8795f0c6e1770937ffe5d0/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/cddfabf76d8795f0c6e1770937ffe5d0/transformed/ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/c26a648b94f3cfbad25784751f4f1ffc/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/c26a648b94f3cfbad25784751f4f1ffc/transformed/ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/39a62c835bb7b8d91710bf0f8642342c/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/39a62c835bb7b8d91710bf0f8642342c/transformed/material-ripple/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a8bd1a284f926371ef1d763beb1e5be8/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a8bd1a284f926371ef1d763beb1e5be8/transformed/ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/0947f9d09be56c6774abe8de83515e26/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/0947f9d09be56c6774abe8de83515e26/transformed/ui-graphics/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/2a019f383733515872af9ded23e610de/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/2a019f383733515872af9ded23e610de/transformed/ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/3c3a639646bb518399b054447d8a80a9/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/3c3a639646bb518399b054447d8a80a9/transformed/ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/0cdadeeb518454bc4d2e4e238d34805f/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/0cdadeeb518454bc4d2e4e238d34805f/transformed/material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a0b39b9a06c79d8671e4b1875429ab4d/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/a0b39b9a06c79d8671e4b1875429ab4d/transformed/foundation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7be4d8b8084e0f960d9c30dbab548fda/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7be4d8b8084e0f960d9c30dbab548fda/transformed/animation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/05f228cc01e80fc0e700a44762076e80/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/05f228cc01e80fc0e700a44762076e80/transformed/ui/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/094f7ebbae51146e1e39567cf7df73db/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/094f7ebbae51146e1e39567cf7df73db/transformed/activity-ktx-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/676db7dc3b8c8f786a6be602931f6806/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/676db7dc3b8c8f786a6be602931f6806/transformed/activity-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/60d074b92cb641847c1727550a7d82cd/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] /Users/akeem/.gradle/caches/9.5.1/transforms/60d074b92cb641847c1727550a7d82cd/transformed/activity-compose-1.11.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5a0e1cfa290427fe3558179ebba3ca87/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.browser:browser:1.8.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5a0e1cfa290427fe3558179ebba3ca87/transformed/browser-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.12.1] /Users/akeem/.gradle/caches/9.5.1/transforms/6fad1dbbab772a7f707c6193d6240e73/transformed/webkit-1.12.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.webkit:webkit:1.12.1] /Users/akeem/.gradle/caches/9.5.1/transforms/6fad1dbbab772a7f707c6193d6240e73/transformed/webkit-1.12.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/862ed6842ff77f321b16b5b21052711a/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/862ed6842ff77f321b16b5b21052711a/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.6.0] /Users/akeem/.gradle/caches/9.5.1/transforms/578421d59389d387a17b9f76acffdf41/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.6.0] /Users/akeem/.gradle/caches/9.5.1/transforms/578421d59389d387a17b9f76acffdf41/transformed/transition-1.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/bf5e3bbdad1655c3f8240a1d7e356d51/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/bf5e3bbdad1655c3f8240a1d7e356d51/transformed/window-core/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/1ec24a314b15d2dcb044d0ef59ae866f/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/1ec24a314b15d2dcb044d0ef59ae866f/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/0cd0475d021f98e7ac31a71db1216fb3/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/0cd0475d021f98e7ac31a71db1216fb3/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/b505d9b19a727a2ebaf2d0010c8b29a7/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/b505d9b19a727a2ebaf2d0010c8b29a7/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5c7883699d60705db34f5a1e39ef9041/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/5c7883699d60705db34f5a1e39ef9041/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/b64552650a4b040e0f28eb9df6d37cc0/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/b64552650a4b040e0f28eb9df6d37cc0/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/f1203e017f8f1099a6122bfd9b57e5f5/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/akeem/.gradle/caches/9.5.1/transforms/f1203e017f8f1099a6122bfd9b57e5f5/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/b3b867d7b7998abae3d9b2937f464429/transformed/ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/b3b867d7b7998abae3d9b2937f464429/transformed/ads-adservices-java-1.0.0-beta05/AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/59b1fbe302b51dff187c0e56a87d6fd0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/59b1fbe302b51dff187c0e56a87d6fd0/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7246238c78326db043b1e53d37a1f4de/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7246238c78326db043b1e53d37a1f4de/transformed/runtime-retain/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/f6d6987e090a6a29b9c0bc71a698e7f2/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/f6d6987e090a6a29b9c0bc71a698e7f2/transformed/runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/ab7ceff13212f223f8e9e8b94e3a55f4/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/ab7ceff13212f223f8e9e8b94e3a55f4/transformed/lifecycle-viewmodel-savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/eb45fefede8d43c71b185108d7a24d8c/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/eb45fefede8d43c71b185108d7a24d8c/transformed/lifecycle-viewmodel-2.9.4/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/15411b8f52c6d7d23499a015d3ebcdb1/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/15411b8f52c6d7d23499a015d3ebcdb1/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/25328cf3098186f706280bfc7da93552/transformed/savedstate-ktx-1.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/25328cf3098186f706280bfc7da93552/transformed/savedstate-ktx-1.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/34972445db540ad00404a3010c547436/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/34972445db540ad00404a3010c547436/transformed/savedstate-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/11c8883303eda6541ac0db5ceabd1856/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/11c8883303eda6541ac0db5ceabd1856/transformed/lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/6771003b1ec193b48f9f2661ff9b4ac9/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/6771003b1ec193b48f9f2661ff9b4ac9/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/49fc90797bcf531cf3d791901138af64/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/49fc90797bcf531cf3d791901138af64/transformed/lifecycle-viewmodel-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/05de435bfffd8f37d080485b547eeac4/transformed/lifecycle-service-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/05de435bfffd8f37d080485b547eeac4/transformed/lifecycle-service-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/f2f42d4ee762c714c54c4368ce996aa4/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/f2f42d4ee762c714c54c4368ce996aa4/transformed/lifecycle-livedata-core-ktx-2.9.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/c2c10a3ebc4a1aa2d8a364eb9c7ec8f5/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/c2c10a3ebc4a1aa2d8a364eb9c7ec8f5/transformed/lifecycle-livedata-core-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/df74e2849e4689eac0acedf24adc7cf8/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/df74e2849e4689eac0acedf24adc7cf8/transformed/lifecycle-livedata-2.9.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/a4ff4f32106dd92f42bbe7168c9c9e14/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/a4ff4f32106dd92f42bbe7168c9c9e14/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/e382151d6de22fe92a0296d96b3b2950/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/e382151d6de22fe92a0296d96b3b2950/transformed/runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/8ee965c06f12066f6f49c823aca175c4/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/8ee965c06f12066f6f49c823aca175c4/transformed/runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/787b9ca17720d87ca93738f0f7ca891f/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.2] /Users/akeem/.gradle/caches/9.5.1/transforms/787b9ca17720d87ca93738f0f7ca891f/transformed/savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/955d555648a8b5a94d7ecdd6a31c05f3/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/955d555648a8b5a94d7ecdd6a31c05f3/transformed/core-ktx-1.17.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/21c74892718447d6a87b492ffe167d68/transformed/datastore-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/21c74892718447d6a87b492ffe167d68/transformed/datastore-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/baa35b13a25c2fbf4560f20bdbafe4ed/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/baa35b13a25c2fbf4560f20bdbafe4ed/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/akeem/.gradle/caches/9.5.1/transforms/fb9cd0a20ca8efc899528d1cdd517bd5/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/akeem/.gradle/caches/9.5.1/transforms/fb9cd0a20ca8efc899528d1cdd517bd5/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7c7a0ad9c3b9eb5e31ecf8ff92c849e7/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/7c7a0ad9c3b9eb5e31ecf8ff92c849e7/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/1aed30a5e18298c45854f73a85fd716d/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/1aed30a5e18298c45854f73a85fd716d/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/f682bc9a3e4b93d7140e7e956acf59f9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/f682bc9a3e4b93d7140e7e956acf59f9/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/a77fd5a213c6020758c9b0a58de46c7c/transformed/sqlite-framework-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/a77fd5a213c6020758c9b0a58de46c7c/transformed/sqlite-framework-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite:2.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d3fd86900f84904981ffbf9366a7528f/transformed/sqlite-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite:2.1.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d3fd86900f84904981ffbf9366a7528f/transformed/sqlite-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/822bc2bd15fb339acb5cb94d9e34323e/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/akeem/.gradle/caches/9.5.1/transforms/822bc2bd15fb339acb5cb94d9e34323e/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c2d4cccaa7201f98245b2abbb65dd669/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c2d4cccaa7201f98245b2abbb65dd669/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/e6a436eda51aad971dcd3d12b3f59f83/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/e6a436eda51aad971dcd3d12b3f59f83/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ec264954d5c650a18607794884683e3a/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ec264954d5c650a18607794884683e3a/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	tools:overrideLibrary
+		ADDED from [com.google.android.gms:play-services-ads:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/57b9986437ce778bf434b369a09610e9/transformed/play-services-ads-25.0.0/AndroidManifest.xml:23:9-49
+	android:targetSdkVersion
+		INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/akeem/Documents/Codex/2026-05-28/build-ios-apps-plugin-build-ios/android/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:27:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:27:22-79
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:28:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:28:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_TOPICS
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:29:5-83
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:29:22-80
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:30:5-32:31
+REJECTED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:27:5-81
+	tools:node
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:32:9-28
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:31:9-65
+queries
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:35:5-68:15
+intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:scheme:https
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:38:9-44:18
+action#android.intent.action.VIEW
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:39:13-65
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:39:21-62
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:41:13-74
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:41:23-71
+data
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:43:13-44
+	android:scheme
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:43:19-41
+intent#action:name:android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:47:9-49:18
+action#android.support.customtabs.action.CustomTabsService
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:48:13-90
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:48:21-87
+intent#action:name:android.intent.action.INSERT+data:mimeType:vnd.android.cursor.dir/event
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:52:9-56:18
+action#android.intent.action.INSERT
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:53:13-67
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:53:21-64
+intent#action:name:android.intent.action.VIEW+data:scheme:sms
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:57:9-61:18
+intent#action:name:android.intent.action.DIAL+data:path:tel:
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:62:9-66:18
+action#android.intent.action.DIAL
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:63:13-65
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:63:21-62
+activity#com.google.android.gms.ads.AdActivity
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:73:9-79:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:77:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:79:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:75:13-122
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:78:13-61
+	android:enableOnBackInvokedCallback
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:76:13-56
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:74:13-65
+provider#com.google.android.gms.ads.MobileAdsInitProvider
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:81:9-86:43
+	android:authorities
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:83:13-73
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:84:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:86:13-40
+	android:initOrder
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:85:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:82:13-76
+service#com.google.android.gms.ads.AdService
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:88:9-92:43
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:90:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:91:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:92:13-40
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:89:13-64
+activity#com.google.android.gms.ads.OutOfContextTestingActivity
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:94:9-98:43
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:97:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:98:13-40
+	android:configChanges
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:96:13-122
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:95:13-82
+activity#com.google.android.gms.ads.NotificationHandlerActivity
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:99:9-106:43
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:101:13-46
+	android:launchMode
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:103:13-44
+	android:exported
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:102:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:106:13-40
+	android:theme
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:105:13-72
+	android:taskAffinity
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:104:13-36
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:100:13-82
+meta-data#com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:108:9-110:36
+	android:value
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:110:13-33
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:109:13-79
+meta-data#com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION
+ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:111:9-113:36
+	android:value
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:113:13-33
+	android:name
+		ADDED from [com.google.android.gms:play-services-ads-api:25.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/d203a1532aa7ae35bad8bd9d58705e8e/transformed/play-services-ads-api-25.0.0/AndroidManifest.xml:112:13-83
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.0] /Users/akeem/.gradle/caches/9.5.1/transforms/17e5f536902ccf952bbb690f96e0fd9a/transformed/play-services-base-18.0.0/AndroidManifest.xml:20:19-85
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-sdk-api:20.1.2] /Users/akeem/.gradle/caches/9.5.1/transforms/de55094005ff26a476d686f01ee460d2/transformed/play-services-measurement-sdk-api-20.1.2/AndroidManifest.xml:25:22-65
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/akeem/.gradle/caches/9.5.1/transforms/40071847837050a3a81806287440a5ec/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.11.1] /Users/akeem/.gradle/caches/9.5.1/transforms/78e5b3cd5ca52d5ac75fa53368707a25/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:28:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:28:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:31:9-39:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/akeem/.gradle/caches/9.5.1/transforms/81be46491f9e6115626b6662f06ed70c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:35:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:33:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:32:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:36:13-38:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:38:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:37:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:41:9-46:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:44:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:45:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:46:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:43:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:42:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:47:9-53:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:50:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:51:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:52:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:53:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:49:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:48:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:54:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:57:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:58:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:56:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:55:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.0] /Users/akeem/.gradle/caches/9.5.1/transforms/63af80f8d93d64faeddd2bcfaef0ac94/transformed/work-runtime-2.7.0/AndroidManifest.xml:140:25-85
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] /Users/akeem/.gradle/caches/9.5.1/transforms/da2087395d4b5a016639c4a376991b73/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/8f5ae4d7c5ab69fedf00d4775afb631f/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+permission#com.akeem.voidapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-permission#com.akeem.voidapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] /Users/akeem/.gradle/caches/9.5.1/transforms/ed672a77e6b022176b3769393c63d690/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/akeem/.gradle/caches/9.5.1/transforms/0b2e772fe982cd30559841f650067e7f/transformed/ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] /Users/akeem/.gradle/caches/9.5.1/transforms/3bf8d2dc8971f97e79ba483df03a60bd/transformed/lifecycle-process-2.9.4/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/akeem/.gradle/caches/9.5.1/transforms/c7d836161006e0a1ac6c3a665e4ca7cb/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:25:9-28:40
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:28:13-37
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:27:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.2.5] /Users/akeem/.gradle/caches/9.5.1/transforms/1a68bfd439615aec0fa67f1ff44d19d0/transformed/room-runtime-2.2.5/AndroidManifest.xml:26:13-74
